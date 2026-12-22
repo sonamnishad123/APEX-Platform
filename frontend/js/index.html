@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX — Student Portal</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="brand">APEX</h1>
+    <nav class="nav-tabs" aria-label="Modules">
+      <button class="nav-tab active" data-target="#attendance">Attendance</button>
+      <button class="nav-tab" data-target="#pyq">PYQs</button>
+      <button class="nav-tab" data-target="#ats">ATS Resume</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="attendance" class="module-section" data-module="attendance">
+      <h2>Attendance Regulator</h2>
+      <p>Module UI loading...</p>
+    </section>
+
+    <section id="pyq" class="module-section" data-module="pyq">
+      <h2>Previous Year Questions</h2>
+      <p>Module UI loading...</p>
+    </section>
+
+    <section id="ats" class="module-section" data-module="ats">
+      <h2>ATS Resume Analyzer</h2>
+      <p>Module UI loading...</p>
+    </section>
+  </main>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/helpers.js"></script>
+</body>
+</html>
