@@ -144,3 +144,6 @@ button:disabled {
     padding: 16px;
   }
 }
+.module-section[hidden] {
+  display: none;
+}
